@@ -1,20 +1,20 @@
 {
-  "name": "hindsight_embed",
-  "package": "hindsight-embed",
-  "version": "1.0.0",
-  "title": "مكتبة hindsight_embed — مكتبة hindsight_embed للغة APL للغة APL",
-  "description": "مكتبة hindsight_embed للغة APL. كلمات عربية للغة APL تلف حزمة hindsight_embed.",
-  "entry": "hindsight_embed_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hindsight-embed"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hindsight_embed"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hindsight_embed"
+ "name": "hindsight_embed",
+ "package": "hindsight-embed",
+ "version": "1.0.0",
+ "title": "مكتبة hindsight_embed للغة APL",
+ "description": "مكتبة hindsight_embed للغة APL. كلمات عربية للغة APL تلف حزمة hindsight_embed.",
+ "entry": "hindsight_embed_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hindsight-embed"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hindsight_embed"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hindsight_embed"
 }
