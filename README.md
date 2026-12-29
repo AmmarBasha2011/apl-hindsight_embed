@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة hindsight_embed للغة APL
 
 مكتبة hindsight_embed للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hindsight_embed`.
